@@ -1,8 +1,8 @@
 class Cft < Formula
   desc "Chrome for Testing per project: one browser, a profile and DevTools port each"
   homepage "https://github.com/heeatw/cft"
-  url "https://github.com/heeatw/cft/archive/refs/tags/v0.1.0.tar.gz"
-  sha256 "821ff978ae1cf0860d5c21ccfb0ae4cee4495bd58f18c2c1abfe5e37d9edfb9d"
+  url "https://github.com/heeatw/cft/archive/refs/tags/v0.1.1.tar.gz"
+  sha256 "4a71c857a5c6e324846a8644a69969edf47ea390e4c908344aa673e5f7f9b01b"
   license "MIT"
   head "https://github.com/heeatw/cft.git", branch: "main"
 
